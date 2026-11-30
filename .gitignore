@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+devices.json
+baseline.cfg
+backups/
+audit_results.json
+reports/
+.pytest_cache/
+.test-deps/
+.env
+.env.*
+!.env.example
+*.pyc

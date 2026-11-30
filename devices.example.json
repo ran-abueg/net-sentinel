@@ -1,0 +1,18 @@
+[
+  {
+    "name": "lab-router",
+    "ip": "192.0.2.1",
+    "port": 22,
+    "device_type": "cisco_ios",
+    "username_env": "NET_AUDITOR_USERNAME",
+    "password_env": "NET_AUDITOR_PASSWORD",
+    "timeout": 30,
+    "error_threshold": 10,
+    "expected_interfaces": {
+      "GigabitEthernet0/0": "up",
+      "GigabitEthernet0/1": "administratively down"
+    },
+    "ping_targets": ["192.0.2.2"],
+    "baseline": "baseline.cfg"
+  }
+]
